@@ -1,0 +1,26 @@
+{
+  "batch": [
+    {
+      "nama": "Mangga",
+      "jumlah": 10,
+      "masuk": "2026-11-22 11:03"
+    },
+    {
+      "nama": "Pepaya",
+      "jumlah": 2000,
+      "masuk": "2026-11-22 11:04"
+    },
+    {
+      "nama": "Alpukat",
+      "jumlah": 10,
+      "masuk": "2026-11-22 11:04"
+    }
+  ],
+  "riwayat": [
+    "[22/11 11:03:33] admin login",
+    "[22/11 11:03:40] admin menjalankan simulasi gangguan etilen",
+    "[22/11 11:03:58] admin menambah 10 kg Mangga",
+    "[22/11 11:04:12] admin menambah 2000 kg Pepaya",
+    "[22/11 11:04:41] admin menambah 10 kg Alpukat"
+  ]
+}
